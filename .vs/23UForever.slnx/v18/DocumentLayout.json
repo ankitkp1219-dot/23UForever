@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Admin\\Desktop\\23UForever\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4CAD8890-277B-A2A0-B42F-62FF97E3E0B1}|C:\\Users\\Admin\\Desktop\\23UForever|c:\\users\\admin\\desktop\\23uforever\\site.master.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4CAD8890-277B-A2A0-B42F-62FF97E3E0B1}|C:\\Users\\Admin\\Desktop\\23UForever|solutionrelative:site.master.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4CAD8890-277B-A2A0-B42F-62FF97E3E0B1}|C:\\Users\\Admin\\Desktop\\23UForever|c:\\users\\admin\\desktop\\23uforever\\23uforever_premium-skincare.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4CAD8890-277B-A2A0-B42F-62FF97E3E0B1}|C:\\Users\\Admin\\Desktop\\23UForever|solutionrelative:23uforever_premium-skincare.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4CAD8890-277B-A2A0-B42F-62FF97E3E0B1}|C:\\Users\\Admin\\Desktop\\23UForever|c:\\users\\admin\\desktop\\23uforever\\product-details.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4CAD8890-277B-A2A0-B42F-62FF97E3E0B1}|C:\\Users\\Admin\\Desktop\\23UForever|solutionrelative:product-details.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4CAD8890-277B-A2A0-B42F-62FF97E3E0B1}|C:\\Users\\Admin\\Desktop\\23UForever|c:\\users\\admin\\desktop\\23uforever\\23uforever_premium-skincare.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{4CAD8890-277B-A2A0-B42F-62FF97E3E0B1}|C:\\Users\\Admin\\Desktop\\23UForever|solutionrelative:23uforever_premium-skincare.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Product-Details.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\23UForever\\Product-Details.aspx.cs",
+              "RelativeDocumentMoniker": "Product-Details.aspx.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\23UForever\\Product-Details.aspx.cs",
+              "RelativeToolTip": "Product-Details.aspx.cs",
+              "ViewState": "AgIAAO0AAAAAAAAAAAAmwEsBAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-03T12:26:03.462Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "23UForever_Premium-Skincare.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\23UForever\\23UForever_Premium-Skincare.aspx.cs",
+              "RelativeDocumentMoniker": "23UForever_Premium-Skincare.aspx.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\23UForever\\23UForever_Premium-Skincare.aspx.cs",
+              "RelativeToolTip": "23UForever_Premium-Skincare.aspx.cs",
+              "ViewState": "AgIAAKMAAAAAAAAAAAAwwI4AAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-03T12:22:48.48Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Site.master.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\23UForever\\Site.master.cs",
+              "RelativeDocumentMoniker": "Site.master.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\23UForever\\Site.master.cs",
+              "RelativeToolTip": "Site.master.cs",
+              "ViewState": "AgIAANAAAAAAAAAAAAAAwO0AAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-03T12:05:14.98Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "23UForever_Premium-Skincare.aspx",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\23UForever\\23UForever_Premium-Skincare.aspx",
+              "RelativeDocumentMoniker": "23UForever_Premium-Skincare.aspx",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\23UForever\\23UForever_Premium-Skincare.aspx",
+              "RelativeToolTip": "23UForever_Premium-Skincare.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-11-03T12:04:25.051Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
